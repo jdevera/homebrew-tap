@@ -4,6 +4,16 @@
 
 ## Formulae
 
+### abp
+
+Convert and manage audiobooks with abp
+
+```bash
+brew install jdevera/tap/abp
+```
+
+See [abp](https://github.com/jdevera/audiobook-pipeline) for documentation.
+
 ### blotter
 
 Records agent guard blocks and failures in local SQLite
