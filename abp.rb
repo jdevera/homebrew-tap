@@ -1,7 +1,7 @@
 class Abp < Formula
   desc "Convert and manage audiobooks with abp"
   homepage "https://github.com/jdevera/audiobook-pipeline"
-  version "0.6.5"
+  version "0.7.0"
   license "MIT"
 
   on_macos do
@@ -10,18 +10,18 @@ class Abp < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/jdevera/audiobook-pipeline/releases/download/v0.6.5/abp-darwin-arm64.tar.gz"
-      sha256 "b35a5fa833aaa23f696dcfad0c41728a7a8bd44a63c1f342fecbb82a88b13018"
+      url "https://github.com/jdevera/audiobook-pipeline/releases/download/v0.7.0/abp-darwin-arm64.tar.gz"
+      sha256 "fcde8c15c12f9870b87e23122d46e73f98dae50f240c9c2ad77f570ebf49691a"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/jdevera/audiobook-pipeline/releases/download/v0.6.5/abp-linux-arm64.tar.gz"
-      sha256 "63ccf2bd8aee7aa2270b72e54f47bb8d80b62e99ab406c9b4ac7234591904683"
+      url "https://github.com/jdevera/audiobook-pipeline/releases/download/v0.7.0/abp-linux-arm64.tar.gz"
+      sha256 "ab0bf664930147b31c53025d6286f7b54a57788bc7457cd47bb72e06a2752dea"
     elsif Hardware::CPU.intel?
-      url "https://github.com/jdevera/audiobook-pipeline/releases/download/v0.6.5/abp-linux-amd64.tar.gz"
-      sha256 "af650850a4f5e7474d6b4099e5080fad94922700ce115da58dd9e9033a671b51"
+      url "https://github.com/jdevera/audiobook-pipeline/releases/download/v0.7.0/abp-linux-amd64.tar.gz"
+      sha256 "7e540b633906bbbb3650145403aebece4e50ae1b8948c98610fde5a69a32b441"
     end
   end
 
